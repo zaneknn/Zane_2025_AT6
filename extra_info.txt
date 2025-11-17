@@ -1,0 +1,1 @@
+This class checks if the integers are positive and valid. And appends them to list. 
